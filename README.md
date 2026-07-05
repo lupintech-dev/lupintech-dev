@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Paschal — Full-Stack Developer 👋
 
-<!--
-**lupintech-dev/lupintech-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build real-world systems, not just tutorials. Currently focused on **PHP/MySQL** and the **React + Node.js** ecosystem.
 
-Here are some ideas to get you started:
+🔭 **Recent projects:**
+- **Amup Portal** — a university admin portal with multi-role access control (Admin/HOD) and automated graduation-session logic
+- **School Results Portal** — a React + Node.js app for managing and displaying academic results
+- **HMIS** — a PHP-based hospital management system handling patient records and admin workflows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 **Tech Stack:**
+`PHP` `MySQL` `React` `Node.js` `JavaScript` `REST APIs`
+
+🌱 Currently open to **remote full-stack roles** and always improving my stack.
+
+📫 Reach me on [LinkedIn](#) or check out my pinned repos below.
+
+---
+*Building under "Lupin Tech"*
