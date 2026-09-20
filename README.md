@@ -15,7 +15,7 @@ I build real-world systems, not just tutorials. Currently focused on **PHP/MySQL
 
 🌱 Currently open to remote full-stack roles and always improving my stack.
 
-📱 Find Lupin Tech elsewhere: [Portfolio](https://lupintech.vercel.app) · [Instagram](https://instagram.com/lupintech_dev)
+📱 Find Lupin Tech elsewhere: [Portfolio](https://lupintechdev.vercel.app) · [Instagram](https://instagram.com/lupintech_dev)
 ---
 *Building under "Lupin Tech"*
 
